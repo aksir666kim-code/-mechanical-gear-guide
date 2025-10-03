@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>คู่มือกลไกเฟือง</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🔥 Intro Loader -->
+  <div id="intro-loader" class="intro-loader">
+    <div class="intro-content">
+      <h1>⚙️ AK Gear Guide</h1>
+      <p>Powered by Mr Sarawut Buaphat</p>
+      <button id="start-btn">🎬 เริ่มใช้งาน</button>
+    </div>
+  </div>
+
+  <!-- 📚 Sidebar Menu -->
+  <aside class="sidebar">
+    <h2>สารบัญ</h2>
+    <ul>
+      <li><a href="#intro">บทนำ</a></li>
+      <li><a href="#components">องค์ประกอบ</a></li>
+      <li><a href="#principle">หลักการทำงาน</a></li>
+      <li><a href="#gear-steps">ขั้นตอนการสร้าง</a></li>
+      <li><a href="#gear-toggle">สรุปขั้นตอน</a></li>
+      <li><a href="#examples">ตัวอย่างการใช้งาน</a></li>
+      <li><a href="#benefits">ประโยชน์</a></li>
+      <li><a href="#gear-animation">ภาพอนิเมชัน</a></li>
+      <li><a href="#author">ผู้จัดทำ</a></li>
+    </ul>
+  </aside>
+
+  <!-- 🧠 Main Content -->
+  <main class="content">
+    <section id="intro">
+      <h1>บทนำ</h1>
+      <p>กลไกเฟืองเป็นระบบที่ใช้ในการส่งกำลังจากจุดหนึ่งไปยังอีกจุดหนึ่ง โดยอาศัยการหมุนของเฟืองขับไปยังเฟืองตาม ซึ่งสามารถควบคุมความเร็วและแรงบิดได้ตามต้องการ</p>
+    </section>
+
+    <section id="components">
+      <h2>องค์ประกอบหลัก</h2>
+      <ul>
+        <li><strong>เฟืองขับ:</strong> รับกำลังจากมอเตอร์หรือมือหมุน</li>
+        <li><strong>เฟืองตาม:</strong> รับแรงหมุนจากเฟืองขับ</li>
+        <li><strong>อัตราทด:</strong> สัดส่วนฟันเฟือง ใช้ควบคุมความเร็วและแรง</li>
+      </ul>
+    </section>
+
+    <section id="principle">
+      <h2>หลักการทำงาน</h2>
+      <p>เมื่อเฟืองขับหมุน จะทำให้เฟืองตามหมุนตามไปด้วย หากเฟืองตามมีฟันมากกว่าเฟืองขับ จะเกิดการทดรอบ ทำให้ความเร็วลดลงแต่แรงบิดเพิ่มขึ้น</p>
+    </section>
+
+    <section id="gear-steps">
+      <h2>🛠️ ขั้นตอนการสร้างกลไกเฟือง</h2>
+      <ol>
+        <li>🔍 <strong>ศึกษาหลักการ:</strong> ทำความเข้าใจเฟืองขับ-เฟืองตาม และอัตราทด</li>
+        <li>📐 <strong>ออกแบบระบบ:</strong> เลือกขนาดเฟืองและตำแหน่งการติดตั้ง</li>
+        <li>🧰 <strong>เตรียมวัสดุ:</strong> เตรียมเฟือง, แกนหมุน, ฐานรอง และเครื่องมือ</li>
+        <li>🔧 <strong>ประกอบกลไก:</strong> ติดตั้งเฟืองขับและเฟืองตามให้ฟันเฟืองสัมผัสกันพอดี</li>
+        <li>⚙️ <strong>ทดสอบการหมุน:</strong> หมุนเฟืองขับและสังเกตการทำงานของเฟืองตาม</li>
+        <li>✅ <strong>ปรับแต่ง:</strong> ตรวจสอบความเรียบลื่นและปรับตำแหน่งให้เหมาะสม</li>
+      </ol>
+    </section>
+
+    <section id="gear-toggle">
+      <button id="toggle-steps">📦 ดูขั้นตอนทั้งหมด</button>
+      <div id="gear-icons" class="hidden">
+        <div class="step-grid">
+          <div class="step-card"><div class="step-icon">🔍</div><h3>ศึกษาหลักการ</h3><p>เข้าใจเฟืองขับ-เฟืองตาม และอัตราทด</p></div>
+          <div class="step-card"><div class="step-icon">📐</div><h3>ออกแบบระบบ</h3><p>กำหนดขนาดและตำแหน่งเฟือง</p></div>
+          <div class="step-card"><div class="step-icon">🧰</div><h3>เตรียมวัสดุ</h3><p>จัดเตรียมเฟือง แกน และเครื่องมือ</p></div>
+          <div class="step-card"><div class="step-icon">🔧</div><h3>ประกอบกลไก</h3><p>ติดตั้งเฟืองให้ฟันสัมผัสกันพอดี</p></div>
+          <div class="step-card"><div class="step-icon">⚙️</div><h3>ทดสอบการหมุน</h3><p>หมุนเฟืองขับและสังเกตการทำงาน</p></div>
+          <div class="step-card"><div class="step-icon">✅</div><h3>ปรับแต่ง</h3><p>ตรวจสอบความเรียบลื่นและแก้ไข</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="examples">
+      <h2>ตัวอย่างการใช้งาน</h2>
+      <ul>
+        <li>ระบบยกของด้วยเฟืองทดรอบ</li>
+        <li>รถขับเคลื่อนด้วยเฟืองจากมอเตอร์</li>
+        <li>แขนกลหมุนอัตโนมัติในหุ่นยนต์</li>
+      </ul>
+    </section>
+
+    <section id="benefits">
+      <h2>ประโยชน์ของการใช้เฟือง</h2>
+      <p>ช่วยควบคุมการเคลื่อนไหว เพิ่มแรงบิด ลดความเร็ว และเปลี่ยนทิศทางการหมุน เหมาะสำหรับงานวิศวกรรมและหุ่นยนต์</p>
+    </section>
+
+    <section id="gear-animation">
+      <h2>🌀 ภาพอนิเมชันกลไกเฟือง</h2>
+      <div class="gear-container">
+        <img src="assets/images/gears.png" alt="ภาพเฟืองขยับ" class="rotating-gears" />
+      </div>
+    </section>
+
+    <section id="author">
+      <div class="author-card">
+        <div class="author-icon">⚙️</div>
+        <div class="author-info">
+          <h2>Mr Sarawut Buaphat</h2>
+          <p>ผู้จัดทำเว็บไซต์คู่มือกลไกเฟือง</p>
+          <p class="quote">“Precision drives power. Mechanism reveals mastery.”</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 🔊 Welcome Audio -->
+  <audio id="welcome-audio" src="assets/sounds/welcome.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
